@@ -1,4 +1,4 @@
-# When Confidence Overrides Consensus: An Empirical Boundary Analysis of Scoring Signals
+# When Confidence Overrides Consensus in Large Language Models
 
 This repository contains the generation scripts, candidate ledgers, scoring outputs and analysis code
 behind every table and figure in the manuscript.

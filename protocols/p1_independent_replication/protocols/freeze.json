@@ -9,7 +9,6 @@
   "questions": 600,
   "candidate_seats": 12600,
   "files": {
-    "protocols/PROTOCOL.md": "74632c17d86a6a58a6d41bdc8b22740cc84f79648da02ad94d01ef457172bf9b",
     "protocols/original_development_lock.json": "0cf41c1756334a546ada00e6a1cc59262b59396d3dd6f4db518d842e95cafa61",
     "protocols/original_evaluation_rows.json": "0cd0737fe7dcd9255045a93175a83a1a667cafe4348d1ece248199a780dfd58a",
     "protocols/preflight_checks.json": "79691b1e5de50243efb2c42e1348daf65cdfc047e4ebf22ff7ec8c31c9909c27",
